@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "WaterWise Tracker",
+  "version": "1.0",
+  "description": "Track and save water daily 💧",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}
